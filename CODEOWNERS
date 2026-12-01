@@ -6,21 +6,21 @@
 
 # Specific owners are listed last. Please keep this list in the alphabetical order
 
-acceptance                 @nfx @alexott
+acceptance                 @alexott
 conversational-agent-app   @vivian-xie-db @yuanchaoma-db
 database-diagram-builder   @alexott
-downstreams                @nfx @alexott
+downstreams                @alexott
 feature-registry-app       @yang-chengg @mparkhe @mingyangge-db @stephanielu5
-go-libs                    @nfx @alexott
+go-libs                    @alexott
 ip_access_list_analyzer    @alexott
 judge-builder              @smoorjani @alkispoly-db
 ka-chat-bot                @taiga-db
 marketplace-provisioning   @michellejm
-metascan                   @nfx @alexott
-runtime-packages           @nfx @alexott
+metascan                   @alexott
+runtime-packages           @alexott
 serverless-jar-job-example @imran-a-hasan
 sql_migration_copilot      @robertwhiffin
 tacklebox                  @Jonathan-Choi
 uc-catalog-cloning         @esiol-db @vasco-lopes
 uc-quickstart              @abhidatabricks @louiscsq
-.github                    @nfx @alexott @gueniai
+.github                    @alexott @gueniai
